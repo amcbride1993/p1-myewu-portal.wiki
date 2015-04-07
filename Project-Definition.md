@@ -7,7 +7,7 @@
 To centralize all of a student's needs in one simple location. The ability to manage courses, view major requirements, financial aid..etc. This could be done on a phone, tablet, or desktop.    
 
 ## User Flows
-
+1 task per column
 
 ###Pay Tuition (loan)
 1. Complete Fafsa 
